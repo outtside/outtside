@@ -6,7 +6,7 @@ Welcome to my GitHub profile! I'm a passionate developer who loves working on in
 
 - 🔭 I’m currently working on various open-source projects.
 - 🌱 I’m currently learning advanced algorithms and data structures.
-- 📫 How to reach me: Twitter
+- 📫 How to reach me: Discord, Telegram
 - 😄 Pronouns: He/Him
 - ⚡ Fun fact: I love hiking and exploring new places.
 
@@ -19,7 +19,7 @@ Welcome to my GitHub profile! I'm a passionate developer who loves working on in
 
 ## More About Me
 
-- Age: 16
+- Age: 18
 - Nationality: Ukrainian
 - Location: Canada
 
