@@ -23,12 +23,3 @@ Welcome to my GitHub profile! I'm a passionate developer who loves working on in
 - Nationality: Ukrainian
 - Location: Canada
 
-## GitHub Stats
-
-![outtside's GitHub stats](https://github-readme-stats.vercel.app/api?username=outtside&show_icons=true&theme=radical)
-
-## Connect with Me
-- [Twitter]([https://twitter.com/yourprofile](https://x.com/outtsidde))
-
-Thank you for visiting my profile!
-
